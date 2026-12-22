@@ -28,3 +28,7 @@
  .pb-case .nm-why { grid-template-columns:minmax(0,1fr); }
  .pb-case .nm-stages { grid-template-columns:minmax(0,1fr); gap:12px; }
 }
+
+/* PROJECT NEON: subculture development section. */
+.pb-case .nw-fig { margin:20px 0 0; }
+.pb-case .nw-fig img { display:block; width:100%; height:auto; border-radius:12px; border:1px solid var(--p-line); }
